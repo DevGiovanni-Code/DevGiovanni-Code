@@ -1,88 +1,35 @@
-
-
 # Giovanni Silveira
 
-### Desenvolvedor Web Front-End | HTML, CSS e JavaScript
+**Desenvolvedor Front-End · Brasília, DF**
 
-Sou desenvolvedor web residente em **Brasília, DF**, com foco na criação de interfaces responsivas, interativas e bem estruturadas.
+Desenho interfaces e desenvolvo sites com HTML, CSS e JavaScript. Na **GDev Web**, acompanho cada projeto desde o primeiro esboço da navegação até a publicação.
 
-Tenho experiência prática no desenvolvimento de projetos com **HTML5, CSS3, JavaScript e Git/GitHub**, incluindo a entrega de um site institucional para uma empresa real.
+Nos meus dois projetos comerciais, o desafio foi diferente. No Uruguai, precisei facilitar a comparação de fotos de uma mesma obra. Em Miami, organizei as escolhas que uma cliente precisa fazer antes de pedir um horário.
 
-Atualmente, busco oportunidades para atuar profissionalmente com desenvolvimento front-end, contribuir com projetos reais e continuar evoluindo tecnicamente.
+[Portfólio](https://giovannidevweb.com/) · [LinkedIn](https://www.linkedin.com/in/giovanni-silveira-dev/) · [Código da galeria em JavaScript](https://github.com/DevGiovanni-Code/silveira-construcciones/blob/main/js/projects.js)
 
----
+## Projetos publicados
 
-## Tecnologias e ferramentas
+| [Silveira Construcciones](https://silveiraconstrucciones.com/) · Uruguai | [Solè Spray Tan](https://spraytansole.com/) · Miami |
+| --- | --- |
+| [![Galeria de obras da Silveira Construcciones](https://giovannidevweb.com/assets/img/vitrine/silveira-2-desktop.webp)](https://silveiraconstrucciones.com/) | [![Calendário de agendamento da Solè Spray Tan](https://giovannidevweb.com/assets/img/vitrine/sole-3-desktop.webp)](https://spraytansole.com/) |
+| **Galeria de obras.** Implementei navegação por teclado e gestos de toque. Ao fechar a galeria, o foco volta ao projeto que a pessoa estava explorando. | **Solicitação de agendamento.** Reuni a escolha do tom de bronzeado, da ocasião, da data e do horário em um fluxo que a cliente pode preencher pelo celular. |
 
-**Front-end**
-- HTML5 e CSS3
-- JavaScript
-- HTML semântico e responsividade
-- Flexbox e CSS custom properties
-- Manipulação do DOM e eventos
-- Formulários, modais e interfaces interativas
+### Por dentro do código da Silveira
 
-**Versionamento e desenvolvimento**
-- Git e GitHub
-- VS Code
-- GitHub Desktop
+Separei os [dados das obras](https://github.com/DevGiovanni-Code/silveira-construcciones/blob/main/js/projects-data.js) da [lógica da galeria](https://github.com/DevGiovanni-Code/silveira-construcciones/blob/main/js/projects.js). Assim, posso incluir novas fotos sem alterar os controles de navegação. A galeria também pré-carrega as imagens vizinhas para reduzir a espera entre fotos.
 
-**Conhecimentos complementares**
-- PHP, MySQL e fundamentos de SQL
-- Curso de Programador PHP e MySQL — Instituto BIOS, Montevidéu, Uruguai. Concluído e aprovado.
+[Ver o repositório e as instruções para rodar o site](https://github.com/DevGiovanni-Code/silveira-construcciones)
 
----
+### [GDev Web](https://giovannidevweb.com/) · Portfólio em português e espanhol
 
-## Projetos em destaque
+Queria que fosse fácil comparar o mesmo site em duas telas. Criei uma vitrine em JavaScript que mantém as prévias de computador e celular sincronizadas. Ao avançar para outra página de um projeto, as duas telas mudam juntas.
 
-### Silveira Construcciones — Projeto profissional
+## Formação e ferramentas
 
-Site institucional desenvolvido para uma empresa real de construção e reformas residenciais no Uruguai.
+- **Front-end** · HTML semântico, CSS responsivo, JavaScript, módulos ES, DOM e eventos
+- **Ferramentas** · Git, GitHub e VS Code
+- **Formação** · Curso de Programador PHP e MySQL pelo Instituto BIOS, em Montevidéu
+- **Idiomas** · Espanhol nativo, português fluente e leitura técnica em inglês
 
-**Tecnologias:** HTML5, CSS3, JavaScript e Git.
-
-**Principais funcionalidades:**
-- Estrutura multipágina e layout responsivo
-- Apresentação de serviços e obras reais
-- Galeria interativa de projetos
-- Navegação por teclado e gestos de toque
-- Formulário de contato integrado ao WhatsApp
-
-[Acessar o site publicado](https://silveiraconstrucciones.com)
-
-[Explorar o código-fonte](https://github.com/DevGiovanni-Code/silveira-construcciones)
-
-### NovaTech — Portfólio de desenvolvimento web
-
-Portfólio que reúne projetos autorais demonstrativos, desenvolvidos para explorar diferentes soluções de interface, responsividade e interatividade.
-
-**Projetos apresentados:**
-- **NovaTech:** página principal do portfólio
-- **Bella Massa:** landing page de restaurante
-- **Clínica Sorriso:** site institucional odontológico
-- **Silva & Associados:** site institucional jurídico
-
-**Tecnologias:** HTML5, CSS3 e JavaScript.
-
-[Explorar o portfólio](https://devgiovanni-code.github.io/novatech-portfolio/)
-
-[Explorar o repositório](https://github.com/DevGiovanni-Code/novatech-portfolio)
-
----
-
-## Idiomas
-
-- **Espanhol:** nativo
-- **Português:** fluente
-- **Inglês:** leitura técnica
-
----
-
-## Contato
-
-Estou aberto a oportunidades profissionais, colaboração em projetos e novos desafios em desenvolvimento web.
-
-- [LinkedIn](https://www.linkedin.com/in/giovanni-silveira-dev)
-- [Portfólio](https://devgiovanni-code.github.io/novatech-portfolio/)
-- [GitHub](https://github.com/DevGiovanni-Code)
-
+Estou aberto a oportunidades em desenvolvimento front-end. [Vamos conversar pelo LinkedIn](https://www.linkedin.com/in/giovanni-silveira-dev/).
