@@ -12,7 +12,7 @@ Nos meus dois projetos comerciais, o desafio foi diferente. No Uruguai, precisei
 
 | [Silveira Construcciones](https://silveiraconstrucciones.com/) · Uruguai | [Solè Spray Tan](https://spraytansole.com/) · Miami |
 | --- | --- |
-| [![Galeria de obras da Silveira Construcciones](https://giovannidevweb.com/assets/img/vitrine/silveira-2-desktop.webp)](https://silveiraconstrucciones.com/) | [![Calendário de agendamento da Solè Spray Tan](https://giovannidevweb.com/assets/img/vitrine/sole-3-desktop.webp)](https://spraytansole.com/) |
+| [![Silveira Construcciones — início no computador e galeria no celular](./assets/silveira-responsive.svg)](https://silveiraconstrucciones.com/) | [![Solè Spray Tan — início no computador e agendamento no celular](./assets/sole-responsive.svg)](https://spraytansole.com/) |
 | **Galeria de obras.** Implementei navegação por teclado e gestos de toque. Ao fechar a galeria, o foco volta ao projeto que a pessoa estava explorando. | **Solicitação de agendamento.** Reuni a escolha do tom de bronzeado, da ocasião, da data e do horário em um fluxo que a cliente pode preencher pelo celular. |
 
 ### Por dentro do código da Silveira
